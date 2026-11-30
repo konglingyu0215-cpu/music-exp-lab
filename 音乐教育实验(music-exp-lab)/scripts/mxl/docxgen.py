@@ -301,7 +301,7 @@ def build(cfg: dict, stats: dict, figs: list[dict], out: str, lang: str = "both"
     fig_no = [0]
     # номера рисунков известны заранее — чтобы ссылки в тексте не расходились с подписями
     ind_figs = [f for f in (figs or [])
-                if str(f.get("name", ""))[:2] in ("01", "02", "03", "04", "05", "06", "07")][:6]
+                if str(f.get("name", ""))[:2] in ("01", "02", "03", "04", "05", "06", "07")][:7]
     lvl_fig = next((f for f in (figs or []) if f.get("name") == "08_levels_criteria"), None)
     dyn_fig = next((f for f in (figs or []) if f.get("name") == "09_dynamics_criteria"), None)
     num, _nxt = {}, 1
