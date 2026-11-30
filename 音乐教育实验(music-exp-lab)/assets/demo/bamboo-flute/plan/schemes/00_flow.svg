@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="442.204724pt" height="145.984252pt" viewBox="0 0 442.204724 145.984252" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T05:51:04.520895</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 145.984252 
+L 442.204724 145.984252 
+L 442.204724 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 14.173228 32.598425 
+L 138.897638 32.598425 
+Q 141.732283 32.598425 141.732283 29.76378 
+L 141.732283 11.338583 
+Q 141.732283 8.503937 138.897638 8.503937 
+L 14.173228 8.503937 
+Q 11.338583 8.503937 11.338583 11.338583 
+L 11.338583 29.76378 
+Q 11.338583 32.598425 14.173228 32.598425 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #e8e8e8; stroke: #1a1a1a; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 158.740157 32.598425 
+L 283.464567 32.598425 
+Q 286.299213 32.598425 286.299213 29.76378 
+L 286.299213 11.338583 
+Q 286.299213 8.503937 283.464567 8.503937 
+L 158.740157 8.503937 
+Q 155.905512 8.503937 155.905512 11.338583 
+L 155.905512 29.76378 
+Q 155.905512 32.598425 158.740157 32.598425 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #e8e8e8; stroke: #1a1a1a; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 303.307087 32.598425 
+L 428.031496 32.598425 
+Q 430.866142 32.598425 430.866142 29.76378 
+L 430.866142 11.338583 
+Q 430.866142 8.503937 428.031496 8.503937 
+L 303.307087 8.503937 
+Q 300.472441 8.503937 300.472441 11.338583 
+L 300.472441 29.76378 
+Q 300.472441 32.598425 303.307087 32.598425 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #e8e8e8; stroke: #1a1a1a; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 14.173228 76.535433 
+L 138.897638 76.535433 
+Q 141.732283 76.535433 141.732283 73.700787 
+L 141.732283 53.291339 
+Q 141.732283 50.456693 138.897638 50.456693 
+L 14.173228 50.456693 
+Q 11.338583 50.456693 11.338583 53.291339 
+L 11.338583 73.700787 
+Q 11.338583 76.535433 14.173228 76.535433 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #ffffff; stroke: #1a1a1a; stroke-width: 0.95; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 158.740157 76.535433 
+L 283.464567 76.535433 
+Q 286.299213 76.535433 286.299213 73.700787 
+L 286.299213 53.291339 
+Q 286.299213 50.456693 283.464567 50.456693 
+L 158.740157 50.456693 
+Q 155.905512 50.456693 155.905512 53.291339 
+L 155.905512 73.700787 
+Q 155.905512 76.535433 158.740157 76.535433 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #ffffff; stroke: #1a1a1a; stroke-width: 0.95; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 303.307087 76.535433 
+L 428.031496 76.535433 
+Q 430.866142 76.535433 430.866142 73.700787 
+L 430.866142 53.291339 
+Q 430.866142 50.456693 428.031496 50.456693 
+L 303.307087 50.456693 
+Q 300.472441 50.456693 300.472441 53.291339 
+L 300.472441 73.700787 
+Q 300.472441 76.535433 303.307087 76.535433 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #ffffff; stroke: #1a1a1a; stroke-width: 0.95; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 14.173228 115.370079 
+L 138.897638 115.370079 
+Q 141.732283 115.370079 141.732283 112.535433 
+L 141.732283 92.125984 
+Q 141.732283 89.291339 138.897638 89.291339 
+L 14.173228 89.291339 
+Q 11.338583 89.291339 11.338583 92.125984 
+L 11.338583 112.535433 
+Q 11.338583 115.370079 14.173228 115.370079 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #e8e8e8; stroke: #1a1a1a; stroke-width: 0.95; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 158.740157 115.370079 
+L 283.464567 115.370079 
+Q 286.299213 115.370079 286.299213 112.535433 
+L 286.299213 92.125984 
+Q 286.299213 89.291339 283.464567 89.291339 
+L 158.740157 89.291339 
+Q 155.905512 89.291339 155.905512 92.125984 
+L 155.905512 112.535433 
+Q 155.905512 115.370079 158.740157 115.370079 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #e8e8e8; stroke: #1a1a1a; stroke-width: 0.95; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 303.307087 115.370079 
+L 428.031496 115.370079 
+Q 430.866142 115.370079 430.866142 112.535433 
+L 430.866142 92.125984 
+Q 430.866142 89.291339 428.031496 89.291339 
+L 303.307087 89.291339 
+Q 300.472441 89.291339 300.472441 92.125984 
+L 300.472441 112.535433 
+Q 300.472441 115.370079 303.307087 115.370079 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #e8e8e8; stroke: #1a1a1a; stroke-width: 0.95; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 142.866142 63.496063 
+Q 148.818898 63.496063 153.765423 63.496063 
+" clip-path="url(#p6a0ec47497)" style="fill: none; stroke: #1a1a1a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 150.565423 61.896063 
+L 153.765423 63.496063 
+L 150.565423 65.096063 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 287.433071 63.496063 
+Q 293.385827 63.496063 298.332352 63.496063 
+" clip-path="url(#p6a0ec47497)" style="fill: none; stroke: #1a1a1a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 295.132352 61.896063 
+L 298.332352 63.496063 
+L 295.132352 65.096063 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 142.866142 102.330709 
+Q 148.818898 102.330709 153.765423 102.330709 
+" clip-path="url(#p6a0ec47497)" style="fill: none; stroke: #1a1a1a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 150.565423 100.730709 
+L 153.765423 102.330709 
+L 150.565423 103.930709 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 287.433071 102.330709 
+Q 293.385827 102.330709 298.332352 102.330709 
+" clip-path="url(#p6a0ec47497)" style="fill: none; stroke: #1a1a1a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 295.132352 100.730709 
+L 298.332352 102.330709 
+L 295.132352 103.930709 
+z
+" clip-path="url(#p6a0ec47497)" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #1a1a1a" x="76.535433" y="22.322634" transform="rotate(-0 76.535433 22.322634)">Констатирующий</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #1a1a1a" x="221.102362" y="22.303134" transform="rotate(-0 221.102362 22.303134)">Формирующий</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #1a1a1a" x="365.669291" y="22.329947" transform="rotate(-0 365.669291 22.329947)">Контрольный</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.8px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #4d4d4d" x="76.535433" y="42.509198" transform="rotate(-0 76.535433 42.509198)">замер «до»</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.8px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #4d4d4d" x="221.102362" y="43.506885" transform="rotate(-0 221.102362 43.506885)">воздействие</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.8px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #4d4d4d" x="365.669291" y="42.509198" transform="rotate(-0 365.669291 42.509198)">замер «после»</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.7px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #1a1a1a" x="76.535433" y="65.048055" transform="rotate(-0 76.535433 65.048055)">ЭГ: замер</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.7px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #1a1a1a" x="221.102362" y="65.048055" transform="rotate(-0 221.102362 65.048055)">ЭГ: авторская программа</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.7px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #1a1a1a" x="365.669291" y="65.048055" transform="rotate(-0 365.669291 65.048055)">ЭГ: замер</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.7px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #1a1a1a" x="76.535433" y="103.858623" transform="rotate(-0 76.535433 103.858623)">КГ: замер</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.7px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #1a1a1a" x="221.102362" y="103.858623" transform="rotate(-0 221.102362 103.858623)">КГ: традиционные занятия</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.7px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #1a1a1a" x="365.669291" y="103.858623" transform="rotate(-0 365.669291 103.858623)">КГ: замер</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'SimSun', 'Microsoft YaHei', 'SimHei'; text-anchor: middle; fill: #4d4d4d" x="221.102362" y="134.893943" transform="rotate(-0 221.102362 134.893943)">проверка равенства «до» → доказательство сдвига «после»</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6a0ec47497">
+   <rect x="0" y="0" width="442.204724" height="145.984252"/>
+  </clipPath>
+ </defs>
+</svg>
